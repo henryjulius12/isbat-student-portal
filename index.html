@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dashboard | ISBAT Student Self-Service</title>
+  <!-- ISBAT Student Self-Service production build -->
+  <link rel="stylesheet" href="portal.css">
+  <style>
+    .quick-links-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+    .quick-link{display:flex;min-height:126px;flex-direction:column;justify-content:space-between;padding:20px;background:#fff;border:1px solid #e4e7ec;border-radius:12px;text-decoration:none;transition:transform .2s,box-shadow .2s}
+    .quick-link:hover{transform:translateY(-3px);box-shadow:0 10px 24px rgba(26,26,46,.08)}
+    .quick-link .quick-icon{font-size:25px;color:#4f46e5}
+    .quick-link strong{display:block;color:#1f2937;font-size:15px}
+    .quick-link span{color:#667085;font-size:12px}
+    @media(max-width:640px){.quick-links-grid{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+  <aside class="sidebar">
+    <a class="university-brand" href="dashboard.html" aria-label="ISBAT University dashboard">
+      <span class="brand-seal">I</span><span><strong>ISBAT</strong><small>UNIVERSITY</small></span>
+    </a>
+    <div class="student-mini"><div class="avatar">AN</div><div><strong>Amina Nabirye</strong><span>BIT/24/1042</span></div></div>
+    <nav class="sidebar-nav" aria-label="Student portal navigation">
+      <a class="active" href="dashboard.html"><span>▦</span> Dashboard</a>
+      <a href="courses.html"><span>▤</span> My Courses</a>
+      <a href="fee-statement.html"><span>▧</span> Fee Statement</a>
+    </nav>
+    <div class="sidebar-footer"><span class="online-dot"></span> Student portal<br><small>2026 / Semester II</small></div>
+  </aside>
+
+  <main class="main-content">
+    <header class="topbar"><div><p class="breadcrumb">Student Self-Service / Dashboard</p><h1>Welcome, Amina</h1><p class="date-line">Saturday, 21 November 2026</p></div><div class="top-actions"><button class="icon-button" aria-label="Notifications">♧<span class="notification-dot"></span></button><div class="top-avatar">AN</div></div></header>
+
+    <section class="status-banner"><div><span class="overline">Academic standing</span><h2>You are making steady progress.</h2><p>Your semester activity and course registration are up to date.</p></div><span style="background:#EAF3DE;color:#27500A;padding:7px 12px;border-radius:999px;font-size:12px;font-weight:700;display:inline-block;">Active</span></section>
+
+    <section class="section-block" aria-labelledby="overview-heading"><div class="section-header"><div><p class="overline">Overview</p><h2 id="overview-heading">Your academic snapshot</h2></div><a class="subtle-link" href="courses.html">View courses <span>→</span></a></div><div class="metric-grid">
+      <article class="metric-card"><div class="metric-icon purple">✦</div><p>Current GPA</p><strong>3.68</strong><span class="metric-trend positive">↑ 0.14 <em>this semester</em></span></article>
+      <article class="metric-card"><div class="metric-icon blue">◈</div><p>Credit Hours</p><strong>18 <small>/ 24</small></strong><span class="metric-trend">75% completed <em>this semester</em></span></article>
+      <article class="metric-card"><div class="metric-icon amber">▣</div><p>Outstanding Fee Balance</p><strong>UGX 480,000</strong><span class="metric-trend due">Due 30 Nov 2026</span></article>
+    </div></section>
+
+    <section class="section-block" aria-labelledby="quick-heading"><div class="section-header"><div><p class="overline">Shortcuts</p><h2 id="quick-heading">Quick links</h2></div></div><div class="quick-links-grid">
+      <a class="quick-link" href="dashboard.html"><span class="quick-icon">▦</span><strong>Dashboard</strong><span>Your academic overview</span></a>
+      <a class="quick-link" href="courses.html"><span class="quick-icon">▤</span><strong>My Courses</strong><span>Classes and weekly timetable</span></a>
+      <a class="quick-link" href="fee-statement.html"><span class="quick-icon">▧</span><strong>Fee Statement</strong><span>View your account balance</span></a>
+      <a class="quick-link" href="#"><span class="quick-icon">◉</span><strong>Update Profile</strong><span>Keep your details current</span></a>
+    </div></section>
+
+    <section class="section-block activity-block" aria-labelledby="activity-heading"><div class="section-header"><div><p class="overline">Latest updates</p><h2 id="activity-heading">Recent activity</h2></div></div><div class="activity-list"><div><span class="activity-symbol green">✓</span><div><strong>Semester II registration confirmed</strong><p>6 courses added to your academic record.</p></div><time>18 Nov</time></div><div><span class="activity-symbol purple">↗</span><div><strong>Payment received</strong><p>UGX 1,200,000 posted to your fee account.</p></div><time>12 Nov</time></div></div></section>
+  </main>
+</body>
+</html>
